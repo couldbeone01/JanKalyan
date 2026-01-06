@@ -1,0 +1,29 @@
+/*
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+.btn {
+  @apply bg-blue-600 text-white px-4 py-3 rounded-lg text-lg;
+}
+
+.btn-secondary {
+  @apply bg-gray-200 text-gray-900 px-4 py-3 rounded-lg text-lg;
+}
+
+.msg {
+  @apply max-w-[80%] px-3 py-2 rounded-lg text-sm mb-2;
+}
+
+.msg.user {
+  @apply bg-blue-500 text-white ml-auto;
+}
+
+.msg.ai {
+  @apply bg-gray-200 text-black mr-auto;
+}
+
+.card {
+  @apply p-4 bg-white rounded-lg shadow cursor-pointer;
+}
+*/
