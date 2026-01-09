@@ -1,22 +1,94 @@
-<<<<<<< HEAD
-# React + Vite
+# 🌐 Jankalyan AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> ⚠️ This application is designed to **run locally only** and is **not intended for public deployment**.
 
-Currently, two official plugins are available:
+**Jankalyan AI** is a privacy-first, AI-powered public welfare assistance system that helps citizens understand government schemes and welfare information using natural language.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The system does **not require login**, uses **no database**, and ensures that **no user data is stored permanently**.
 
-## React Compiler
+---
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## 📌 Problem Statement
 
-Note: This will impact Vite dev & build performances.
+Citizens often struggle to:
+- Discover relevant government schemes
+- Understand eligibility criteria and benefits
+- Trust digital platforms that store personal data
 
-## Expanding the ESLint configuration
+Most existing platforms require authentication or store user information, creating privacy concerns.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# jankalyan
->>>>>>> 51b490ca57327b9435cdbe5fb89e7e9b2a3b5608
+---
+
+## 💡 Solution
+
+**Jankalyan AI** provides:
+- AI-based guidance for welfare-related queries
+- Complete anonymity for users
+- Session-based interaction with instant data deletion
+
+All processing happens locally, and data exists only for the active session.
+
+---
+
+## ✨ Key Features
+
+- 🤖 AI chatbot powered by **Google Gemini API**
+- 🏛 Guidance on government schemes & welfare programs
+- 🧠 Session-based temporary data handling
+- 🗑 One-click **End Session** to clear all data
+- 🔒 No login, no database, no permanent storage
+- 💻 Runs entirely on local machine
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+- React (Vite)
+- Tailwind CSS
+- JavaScript (ES6+)
+
+### Backend
+- Node.js
+- Express.js
+
+### AI / NLP
+- Google Gemini API
+
+### Data Handling
+- In-memory / session-based storage
+- Data cleared on session termination
+
+---
+
+## 🔄 Application Workflow
+
+1. User runs the application locally
+2. User enters a welfare-related query
+3. Frontend sends the request to backend API
+4. Backend forwards the query to Gemini API
+5. AI response is returned to the frontend
+6. Response is stored temporarily in session memory
+7. User clicks **End Session**
+8. All session data is cleared immediately
+
+---
+
+## 🔐 Privacy & Data Policy
+
+- ❌ No database
+- ❌ No authentication
+- ❌ No permanent data storage
+- ✅ Session-only in-memory data
+- 🗑 Manual session termination available
+
+This ensures a **strict privacy-first experience**.
+
+---
+
+## ⚙️ Local Setup
+
+### Clone Repository
+```bash
+git clone <repository-url>
+cd project-root
